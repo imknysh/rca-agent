@@ -1,0 +1,23 @@
+[project]
+name = "rca-agent"
+version = "0.1.0"
+description = "AI-powered Root Cause Analysis agent built with LangGraph and Kagent"
+requires-python = ">=3.13"
+dependencies = [
+    "kagent-langgraph",
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+    "langchain-openai>=0.3.0",
+    "langgraph-checkpoint-sqlite>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "hypothesis",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

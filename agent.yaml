@@ -1,0 +1,16 @@
+apiVersion: kagent.dev/v1alpha2
+kind: Agent
+metadata:
+  name: rca-agent
+spec:
+  description: AI-powered Root Cause Analysis agent
+  type: BYO
+  byo:
+    deployment:
+      image: localhost:5001/rca-agent:latest
+      env:
+        - name: OPENAI_API_KEY
+          valueFrom:
+            secretKeyRef:
+              name: kagent-openai
+              key: OPENAI_API_KEY

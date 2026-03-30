@@ -1,0 +1,29 @@
+{
+  "name": "rca-agent",
+  "description": "AI-powered Root Cause Analysis agent that investigates alerts using logs, related alerts, source code, and runbooks.",
+  "url": "localhost:8080",
+  "version": "0.1.0",
+  "capabilities": { "streaming": true },
+  "defaultInputModes": ["text"],
+  "defaultOutputModes": ["text"],
+  "skills": [
+    {
+      "id": "root-cause-analysis",
+      "name": "Root Cause Analysis",
+      "description": "Analyze alerts and identify root causes through structured investigation.",
+      "tags": ["observability", "incident-response", "debugging"]
+    },
+    {
+      "id": "log-analysis",
+      "name": "Log Analysis",
+      "description": "Pull and analyze logs from affected services to identify error patterns.",
+      "tags": ["observability", "logging", "debugging"]
+    },
+    {
+      "id": "runbook-lookup",
+      "name": "Runbook Lookup",
+      "description": "Retrieve and apply runbook procedures for known issues.",
+      "tags": ["incident-response", "remediation", "runbooks"]
+    }
+  ]
+}
